@@ -24,6 +24,7 @@ Online tools for reducing image file size without noticeable quality loss.
 - [Compress JPEG](https://compressjpeg.com) – Simple bulk JPEG image compression online.
 - [Compress 50 KB](https://compress50kb.com/) – Compress images to exactly 50 KB, ideal for strict size limits.
 - [BulkPicTools](https://bulkpictools.com/) - A privacy-first, client-side batch image processor (Compress, Convert, Crop) based on WebAssembly.
+- [SnapShrink](https://snapshrink-tools.pages.dev/) – Privacy-first browser image tools that run entirely on the canvas: compress a batch of up to 60 images with a target size in KB, convert, resize and crop, with nothing uploaded.
 
 ---
 
