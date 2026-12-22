@@ -35,6 +35,7 @@ Tools for resizing, cropping, and basic dimension adjustments.
 - [Simple Image Resizer](https://www.simpleimageresizer.com) – Lightweight and straightforward image resizing tool.
 - [ResizePixel](https://www.resizepixel.com) – Resize and crop images with preview support.
 - [FreeSplitter](https://www.freesplitter.com/) – Split a single image into a specified number of parts according to your requirements.
+- [PixelArtHive](https://pixelarthive.com/) – Convert images to pixel art and upscale pixel-art sprites in the browser; processing runs locally.
 
 ---
 
